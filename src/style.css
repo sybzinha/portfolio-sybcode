@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Exo:wght@400;500;600&display=swap");
+
+:root {
+  /* Cores de Fundo */
+  --color-bg-primary: hsl(219, 4%, 4%);
+  --color-bg-secondary: #1a1a1a;
+
+  /* Cores de Texto */
+  --color-text-light: #e7e7e7;
+  --color-text-white: #fff;
+  --color-text-gray: gray;
+  --color-text-light-gray: #aaa;
+  --color-text-black: black;
+
+  /* Cores de Destaque (Verdes) */
+  --color-green-primary: #1a4f45;
+  --color-green-secondary: #2a5f55;
+  --color-green-accent-light: #43746b;
+  --color-green-accent-medium: #3a6f65;
+
+  /* Cores de Borda/Sombra/Detalhe */
+  --color-border-dark: #2a2a2a;
+  --color-border-light: #444;
+  --color-shadow-light: rgba(255, 255, 255, 0.3);
+  --color-shadow-dark: rgba(0, 0, 0, 0.5);
+  --color-shadow-darker: rgba(0, 0, 0, 0.7);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-bg-primary);
+}
+
+body {
+  font-family: "Exo", sans-serif;
+  color: var(--color-text-light);
+  min-height: 100vh;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+.container {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 2rem;
+  position: relative;
+}
