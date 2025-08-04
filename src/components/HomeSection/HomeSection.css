@@ -1,0 +1,309 @@
+#home {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.content {
+  max-width: 40rem;
+  margin-left: 10%;
+  z-index: 997;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.tag-dev {
+  position: relative;
+  width: 18rem;
+  height: 2.5rem;
+  border-radius: 50px;
+  background: linear-gradient(
+    to right,
+    var(--color-green-accent-light),
+    var(--color-green-accent-medium),
+    var(--color-green-secondary),
+    var(--color-green-primary)
+  );
+  background-size: 200%;
+  animation: animationGradient 2.5s linear infinite;
+  box-shadow: 0 0 15px var(--color-shadow-light);
+}
+
+@keyframes animationGradient {
+  to {
+    background-position: 200%;
+  }
+}
+
+.tag-dev .tag {
+  position: absolute;
+  inset: 3px 3px 3px 3px;
+  background-color: var(--color-text-black);
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.5s ease;
+  cursor: default;
+}
+
+.tag-dev .tag:hover {
+  color: var(--color-green-secondary);
+}
+
+.content h1 {
+  font-size: 3rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  margin: 2rem 0;
+  line-height: 1.2;
+  text-shadow: 0 0 10px var(--color-shadow-light);
+}
+
+.description {
+  font-size: 1.2rem;
+  letter-spacing: 0.05em;
+  max-width: 35rem;
+  color: var(--color-text-gray);
+}
+
+.btns {
+  display: flex;
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+.btn-about-me {
+  text-decoration: none;
+  border: 1px solid var(--color-border-dark);
+  color: var(--color-green-primary);
+  padding: 0.7rem 1.2rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  transition: background-color 0.2s ease;
+}
+
+.btn-about-me:hover {
+  background-color: var(--color-bg-secondary);
+}
+
+.btn-view-projects {
+  text-decoration: none;
+  background-color: var(--color-text-light);
+  color: var(--color-text-black);
+  padding: 0.6rem 2.5rem;
+  border-radius: 50px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  transition: background-color 0.2s ease;
+}
+
+.btn-view-projects:hover {
+  background-color: var(--color-border-dark);
+}
+
+.particles {
+  position: absolute;
+  top: -33.5%;
+  right: -21%;
+  pointer-events: auto;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1;
+}
+
+.slogan {
+  display: flex;
+  position: absolute;
+  top: 16%;
+  left: 71.5%;
+  transform: translate(-50%, -50%);
+  z-index: 996;
+  color: var(--color-text-light);
+  font-weight: 100;
+  font-size: 1.1rem;
+  letter-spacing: 0.2em;
+  text-align: center;
+  pointer-events: none;
+}
+
+/* =================================== */
+/* MEDIA QUERIES                     */
+/* =================================== */
+
+@media (max-width: 1400px) {
+  .content {
+    max-width: 38rem;
+    margin-left: 8%;
+  }
+  .content h1 {
+    font-size: 2.8rem;
+  }
+  .description {
+    font-size: 1.1rem;
+    max-width: 32rem;
+  }
+  .btn-view-projects {
+    padding: 0.6rem 2.2rem;
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .content {
+    max-width: 32rem;
+    margin-left: 5%;
+  }
+  .content h1 {
+    font-size: 2.4rem;
+  }
+  .description {
+    font-size: 1rem;
+    max-width: 28rem;
+  }
+  .btn-about-me {
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+  }
+  .btn-view-projects {
+    padding: 0.5rem 2rem;
+    font-size: 1rem;
+  }
+  .particles {
+    scale: 0.7;
+    top: -36%;
+    right: -15%;
+  }
+
+  .slogan {
+    scale: 0.8;
+    top: 14%;
+    left: 63%;
+  }
+}
+
+@media (max-width: 768px) {
+  #home {
+    padding-top: 5rem;
+    justify-content: flex-start;
+  }
+  .content {
+    margin-top: 3rem;
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+  .tag-dev {
+    width: 14rem;
+    margin: 0 auto;
+  }
+  .content h1 {
+    font-size: 2.2rem;
+    margin: 1.2rem 0;
+  }
+  .description {
+    font-size: 0.95rem;
+    max-width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .btns {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.7rem;
+    margin-top: 2rem;
+  }
+  .btn-about-me,
+  .btn-view-projects {
+    width: 85%;
+    padding: 0.8rem 1rem;
+    font-size: 0.85rem;
+  }
+  .particles {
+    visibility: hidden;
+    scale: 0.65;
+    top: -20%;
+    right: 0.5%;
+  }
+
+  .slogan {
+    font-size: 1rem;
+    scale: 1;
+    top: 20%;
+    left: 51%;
+  }
+}
+
+@media (max-width: 480px) {
+  #home {
+    padding-top: 4rem;
+  }
+  .content {
+    margin-top: 2rem;
+  }
+  .tag-dev {
+    width: 12rem;
+    height: 2.2rem;
+  }
+  .tag-dev .tag {
+    font-size: 0.85em;
+  }
+  .content h1 {
+    font-size: 1.8rem;
+  }
+  .description {
+    font-size: 0.85rem;
+  }
+  .btn-about-me,
+  .btn-view-projects {
+    width: 95%;
+    padding: 0.7rem 0.8rem;
+    font-size: 0.8rem;
+  }
+  .particles {
+    scale: 0.5;
+    top: -27%;
+    right: 0%;
+  }
+
+  .slogan {
+    font-size: 0.8rem;
+    scale: 0.9;
+    top: 20%;
+    left: 48%;
+  }
+}
+
+@media (max-width: 320px) {
+  .content {
+    margin-top: 1.5rem;
+  }
+  .tag-dev {
+    width: 10rem;
+    height: 2rem;
+  }
+  .tag-dev .tag {
+    font-size: 0.8em;
+  }
+  .content h1 {
+    font-size: 1.5rem;
+  }
+  .description {
+    font-size: 0.8rem;
+  }
+  .btn-about-me,
+  .btn-view-projects {
+    width: 100%;
+    font-size: 0.75rem;
+  }
+  .particles {
+    scale: 0.3;
+    top: -30%;
+    right: 0%;
+  }
+}

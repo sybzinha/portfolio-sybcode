@@ -1,0 +1,254 @@
+header {
+  top: 0;
+  background-color: var(--color-bg-primary);
+  z-index: 999;
+  display: flex;
+  position: sticky;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5rem;
+  width: 100%;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 3rem;
+  font-weight: 300;
+}
+
+.logo {
+  cursor: default;
+}
+
+.logo .green-code {
+  color: var(--color-green-primary);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  margin-left: -5%;
+}
+
+nav a {
+  font-size: 1.2rem;
+  letter-spacing: 0.1rem;
+  transition: color 0.2s ease;
+  text-decoration: none;
+  color: inherit;
+  z-index: 999;
+}
+
+nav a:hover {
+  color: var(--color-border-dark);
+  font-size: 130%;
+}
+
+.btn-contact {
+  background-color: var(--color-text-light);
+  color: var(--color-text-black);
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  border: none;
+  font-size: 1.2rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+  z-index: 999;
+}
+
+.btn-contact:hover {
+  background-color: var(--color-text-white);
+}
+
+/* --- Menu Hambúrguer (Ícone e Overlay) --- */
+
+.menu-icon {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 20px;
+  cursor: pointer;
+  z-index: 1000;
+  position: relative;
+}
+
+.menu-icon .bar {
+  width: 100%;
+  height: 3px;
+  background-color: var(--color-text-white);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.menu-icon.open .bar:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+.menu-icon.open .bar:nth-child(2) {
+  opacity: 0;
+}
+.menu-icon.open .bar:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+.mobile-menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.973);
+  z-index: 998;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform: translateX(100%);
+  transition: transform 0.4s ease-in-out, visibility 0s 0.4s,
+    opacity 0.4s ease-in-out;
+  visibility: hidden;
+  opacity: 0;
+}
+
+.mobile-menu-overlay.open {
+  transform: translateX(0);
+  visibility: visible;
+  opacity: 1;
+  transition: transform 0.4s ease-in-out, visibility 0s 0s,
+    opacity 0.4s ease-in-out;
+}
+
+.mobile-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+  width: 80%;
+  max-width: 300px;
+  background-color: var(--color-bg-secondary);
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+  opacity: 1 !important;
+}
+
+.mobile-nav a {
+  color: var(--color-text-white);
+  font-size: 1.5rem;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  width: 100%;
+  text-align: center;
+  padding: 0.5rem 0;
+}
+
+.mobile-nav a:hover {
+  color: var(--color-green-primary);
+}
+
+.btn-contact-mobile {
+  background-color: var(--color-green-primary);
+  color: var(--color-text-white);
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  border: none;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+  margin-top: 1rem;
+  text-decoration: none;
+  width: 80%;
+  text-align: center;
+}
+
+.btn-contact-mobile:hover {
+  background-color: var(--color-green-secondary);
+}
+
+/* =================================== */
+/* MEDIA QUERIES                       */
+/* =================================== */
+
+@media (max-width: 1400px) {
+  header {
+    padding: 1rem 3rem;
+  }
+  header h1 {
+    font-size: 2.8rem;
+  }
+  nav {
+    gap: 2.5rem;
+  }
+  .btn-contact {
+    padding: 0.75rem 1.8rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  header {
+    padding: 1rem 2rem;
+  }
+  header h1 {
+    font-size: 2.2rem;
+  }
+  nav {
+    gap: 2rem;
+  }
+  .btn-contact {
+    padding: 0.7rem 1.5rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    padding: 1rem 2rem;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+  header h1 {
+    font-size: 1.6rem;
+    flex-grow: 0;
+  }
+  nav {
+    display: none;
+  }
+  .btn-contact {
+    padding: 0.6rem 1rem;
+    font-size: 0.85rem;
+    display: none;
+  }
+  .menu-icon {
+    display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    padding: 0.7rem 0.7rem;
+  }
+  header h1 {
+    font-size: 1.3rem;
+  }
+  .btn-contact {
+    padding: 0.5rem 0.8rem;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 320px) {
+  header {
+    padding: 0.5rem 0.5rem;
+  }
+  header h1 {
+    font-size: 1.1rem;
+  }
+  .btn-contact {
+    padding: 0.4rem 0.7rem;
+    font-size: 0.75rem;
+  }
+}

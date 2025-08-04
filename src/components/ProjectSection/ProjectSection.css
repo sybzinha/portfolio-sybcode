@@ -1,0 +1,311 @@
+/* --- Seção de Projetos --- */
+#projects {
+  min-height: 125vh;
+  padding: 80px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: var(--color-bg-primary);
+}
+
+.section-title {
+  font-size: 3.5em;
+  font-weight: 700;
+  color: var(--color-text-white);
+  margin-bottom: 20px;
+  text-shadow: 0 0 15px var(--color-shadow-light);
+  letter-spacing: 0.05em;
+}
+
+.section-subtitle {
+  font-size: 1.15em;
+  color: var(--color-text-gray);
+  max-width: 800px;
+  margin: 0 auto 60px auto;
+  line-height: 1.6;
+}
+
+.project-highlight {
+  font-weight: 700;
+  color: var(--color-green-primary);
+  animation: subtleColorPulse 2s ease-in-out infinite alternate;
+}
+
+@keyframes subtleColorPulse {
+  from {
+    color: var(--color-text-light-gray);
+  }
+  to {
+    color: var(--color-green-primary);
+  }
+}
+
+.projects-list-simple {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.project-item-simple {
+  background-color: var(--color-bg-secondary);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px var(--color-shadow-dark);
+  transition: transform 0.2s ease;
+}
+
+.project-item-simple:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px var(--color-shadow-darker);
+}
+
+.project-item-simple h3 {
+  font-size: 2em;
+  color: var(--color-green-primary);
+  text-shadow: 0 0 3px var(--color-border-light);
+  margin-bottom: 15px;
+}
+
+.project-item-simple p {
+  margin-top: 2%;
+  font-size: 1.1em;
+  color: var(--color-text-light-gray);
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.project-links-simple {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn-project-simple {
+  width: 50%;
+  background-color: var(--color-green-primary);
+  color: var(--color-text-white);
+  border: 1px solid var(--color-green-primary);
+  white-space: nowrap;
+  text-decoration: none;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-size: 1em;
+  font-weight: 600;
+  transition: background-color 0.2s ease, color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.btn-project-simple:hover {
+  background-color: var(--color-green-secondary);
+  border-color: var(--color-green-secondary);
+}
+
+/* --- Modal de Zoom da Imagem --- */
+.image-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.image-modal-content {
+  position: relative;
+  max-width: 75%;
+  max-height: 80%;
+}
+
+.image-modal-img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.image-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 25px;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.image-modal-close:hover,
+.image-modal-close:focus {
+  color: #bbb;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Estilos para os botões de navegação do modal */
+.modal-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 1.5rem;
+  z-index: 10;
+  transition: background-color 0.3s ease;
+  border-radius: 5px;
+}
+
+.modal-button:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.modal-prev {
+  left: 10px;
+}
+
+.modal-next {
+  right: 10px;
+}
+
+/* =================================== */
+/* MEDIA QUERIES                       */
+/* =================================== */
+
+@media (max-width: 1400px) {
+  .section-title {
+    font-size: 3.2em;
+  }
+  .section-subtitle {
+    font-size: 1.1em;
+    max-width: 750px;
+  }
+  .projects-list-simple {
+    max-width: 750px;
+    gap: 35px;
+  }
+  .project-item-simple {
+    padding: 28px;
+  }
+  .project-item-simple h3 {
+    font-size: 1.9em;
+  }
+  .project-item-simple p {
+    font-size: 1.05em;
+  }
+}
+
+@media (max-width: 1024px) {
+  .section-title {
+    font-size: 2.8em;
+  }
+  .section-subtitle {
+    font-size: 1em;
+    max-width: 650px;
+  }
+  .projects-list-simple {
+    max-width: 650px;
+    gap: 30px;
+  }
+  .project-item-simple {
+    padding: 25px;
+  }
+  .project-item-simple h3 {
+    font-size: 1.7em;
+  }
+  .project-item-simple p {
+    font-size: 0.95em;
+  }
+  .btn-project-simple {
+    padding: 0.8rem 1.5rem;
+    font-size: 0.9em;
+  }
+}
+
+@media (max-width: 768px) {
+  #projects {
+    padding: 50px 10px;
+  }
+  .section-title {
+    font-size: 2.5em;
+    margin-bottom: 30px;
+  }
+  .section-subtitle {
+    font-size: 0.95em;
+    max-width: 95%;
+    margin-bottom: 30px;
+  }
+  .projects-list-simple {
+    gap: 25px;
+    max-width: 95%;
+  }
+  .project-item-simple {
+    padding: 20px;
+  }
+  .project-item-simple h3 {
+    font-size: 1.5em;
+  }
+  .project-item-simple p {
+    font-size: 0.9em;
+  }
+  .project-links-simple {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .btn-project-simple {
+    padding: 0.7rem 1.2rem;
+    font-size: 0.85em;
+    width: 90%;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 480px) {
+  #projects {
+    padding: 40px 8px;
+  }
+  .section-title {
+    font-size: 2em;
+  }
+  .section-subtitle {
+    font-size: 0.85em;
+  }
+  .project-item-simple {
+    padding: 18px;
+  }
+  .project-item-simple h3 {
+    font-size: 1.3em;
+  }
+  .project-item-simple p {
+    font-size: 0.85em;
+  }
+  .btn-project-simple {
+    padding: 0.6rem 1rem;
+    font-size: 0.8em;
+    width: 95%;
+  }
+}
+
+@media (max-width: 320px) {
+  .section-title {
+    font-size: 1.8em;
+  }
+  .project-item-simple h3 {
+    font-size: 1.2em;
+  }
+  .project-item-simple p {
+    font-size: 0.8em;
+  }
+  .btn-project-simple {
+    font-size: 0.75em;
+  }
+}
