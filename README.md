@@ -1,12 +1,22 @@
-# React + Vite
+# Meu Portfólio Pessoal ✨
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Sobre o Projeto 🚀
 
-Currently, two official plugins are available:
+Este repositório contém o código-fonte do meu portfólio online. O projeto foi desenvolvido do zero com o objetivo de demonstrar minhas habilidades em desenvolvimento front-end, criação de componentes interativos e design responsivo. A aplicação serve como uma vitrine para meus projetos e habilidades técnicas.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tecnologias Utilizadas 🛠️
 
-## Expanding the ESLint configuration
+O projeto foi construído utilizando as seguintes tecnologias principais:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React:** Para a construção da interface de usuário com uma arquitetura baseada em componentes. ⚛️
+- **Vite:** Como ambiente de desenvolvimento e ferramenta de build, proporcionando um desenvolvimento rápido e otimizado. ⚡
+- **JavaScript (ES6+):** Linguagem de programação principal para a lógica da aplicação. 💻
+- **CSS:** Utilizado para a estilização, com ênfase em CSS customizado, variáveis, Flexbox e Media Queries para um design responsivo. 🎨
+- **Spline:** Integrado para a criação da experiência 3D interativa na página inicial. 🔮
+- **Swiper.js:** Biblioteca para o desenvolvimento do carrossel de projetos de forma eficiente. ➡️
+
+<br />
+
+<div align="center">
+  Desenvolvido com ❤️ por <a href="https://github.com/sybzinha">sybzinha</a>
+</div>
