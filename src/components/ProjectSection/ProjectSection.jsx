@@ -39,7 +39,9 @@ function ProjectsSection() {
         E, por falar em projetos, este próprio{" "}
         <span className="project-highlight">portfólio pessoal</span> foi
         desenvolvido do zero por mim, com o objetivo de demonstrar minhas
-        habilidades em React, JavaScript, CSS, Spline e Swiper.js.
+        habilidades em <strong>React</strong>, <strong>JavaScript</strong>,{" "}
+        <strong>CSS</strong>, <strong>Spline</strong> e{" "}
+        <strong>Swiper.js</strong>.
       </p>
 
       <div className="projects-list-simple">
